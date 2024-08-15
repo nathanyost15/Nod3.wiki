@@ -1,1 +1,1 @@
-Writing up a library to help with working with node tree structures of data. Currently I am working on building out a tree of nodes but some of those nodes depend on another one being built first. So I began looking into Topological Sorting (Depth first). This will give a list of nodes that need to be built in the order they need to be built
+
